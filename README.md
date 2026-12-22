@@ -381,10 +381,6 @@ The platform also provides administrators with tools to manage orders and suppor
 
 ---
 
-**Project Name:** Digital Heroes  
-**Project Type:** Web-to-Print E-commerce Application  
-**Frontend:** Next.js and React  
-**Backend:** Node.js and Express.js  
-**Database:** Supabase PostgreSQL  
-**Designer:** Fabric.js  
-**Development Progress:** Up to Phase 5
+# Github Link
+
+https://github.com/pmsm901-hash/digital_heros_web_to_print_platform
