@@ -1,0 +1,29 @@
+
+# Environment files - never upload secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Node modules
+node_modules/
+
+# Next.js build files
+.next/
+out/
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
